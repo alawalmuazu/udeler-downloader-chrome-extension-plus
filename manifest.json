@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Udemy Downloader",
+    "description": "Udemy downloader extension.",
+    "short_name": "Udemy download",
+    "version": "3.2",
+    "background": {
+        "service_worker": "createWindow.js"
+    },
+    "icons": {
+        "16": "logo.png",
+        "48": "logo.png",
+        "128": "logo.png"
+    },
+    "permissions": [
+        "downloads",
+        "cookies",
+        "tabs"
+    ],
+    "host_permissions": [
+        "*://*.udemy.com/*",
+        "*://*.udemycdn.com/*",
+        "*://*.cloudfront.net/*"
+    ],
+    "action": {
+        "default_icon": "logo.png"
+    }
+}
